@@ -1,0 +1,7 @@
+{
+  "name": "Smart Barcode Scanner - باركود ذكي",
+  "description": "تطبيق متطور لمسح الباركود والحصول على معلومات المنتج، القيم الغذائية، مقارنة الأسعار، وتحليل المكونات.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
